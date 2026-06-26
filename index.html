@@ -24,6 +24,8 @@
       href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
+
+    <script src="./JS/script.js" defer></script>
   </head>
   <body>
     <div class="main-container">
@@ -75,11 +77,12 @@
                   class="email-box"
                   name="email"
                   placeholder=" email@company.com"
+                  required
                 />
               </div>
             </form>
 
-            <button class="btn">
+            <button class="btn btn-1">
               <a> Subscribe to monthly newsletter </a>
             </button>
           </div>
@@ -89,7 +92,7 @@
           <!-- Success message start -->
         </div>
 
-        <div class="modal success">
+        <div class="modal hidden">
           <img
             src="./assets/images/icon-success.svg"
             class="success-icon"
@@ -103,7 +106,7 @@
             and click the button inside to confirm your subscription.
           </p>
 
-          <button class="btn">Dismiss message</button>
+          <button class="btn btn-2">Dismiss message</button>
           <!-- Success message end -->
         </div>
       </main>

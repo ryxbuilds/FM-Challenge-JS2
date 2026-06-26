@@ -145,6 +145,9 @@ body {
 /* Second Page */
 .modal {
   padding: var(--padding);
+}
+
+.hidden {
   display: none;
 }
 
@@ -170,6 +173,12 @@ body {
 .success {
   display: active;
 }
+
+/* Mobile  */
+
+/* @media (min-width: 23.4rem) {
+  
+} */
 
 /* large Displays   1024px*/
 
