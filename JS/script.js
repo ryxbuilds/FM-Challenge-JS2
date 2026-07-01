@@ -1,15 +1,19 @@
 "use strict";
 
+console.log("JS loaded");
+
 const submitBtn = document.querySelector(".btn-1");
 const successPage = document.querySelector(".modal");
+const imageCard = document.querySelector(".image-container");
+const textCard = document.querySelector(".text-section");
 
 const secondPage = function (e) {
   e.preventDefault();
-  successPage.classList.remove(".hidden");
+
+  successPage.classList.toggle("hidden");
+
+  imageCard.classList.toggle("hidden");
+  textCard.classList.toggle("hidden");
 };
 
 submitBtn.addEventListener("click", secondPage);
-
-//  submitBtn.addEventListener('click') {
-//     e.preventDefault();
-// }
