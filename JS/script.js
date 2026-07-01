@@ -8,12 +8,15 @@ const imageCard = document.querySelector(".image-container");
 const textCard = document.querySelector(".text-section");
 
 const secondPage = function (e) {
-  e.preventDefault();
+  // e.preventDefault();
 
   successPage.classList.toggle("hidden");
 
   imageCard.classList.toggle("hidden");
   textCard.classList.toggle("hidden");
+
+  successPage.style.width = "28rem";
+  successPage.style.margin = "0 auto 0 auto";
 };
 
 submitBtn.addEventListener("click", secondPage);

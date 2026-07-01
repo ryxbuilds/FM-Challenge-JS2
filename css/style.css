@@ -114,8 +114,8 @@ body {
 }
 
 .email-box {
-  width: 18rem;
-  height: 2.5rem;
+  width: 100%;
+  height: 3rem;
   padding: 0 0 0 1rem;
   border-radius: var(--border-radius-2);
   color: var(--Grey);
@@ -132,7 +132,8 @@ body {
 .btn {
   text-align: center;
 
-  width: 18rem;
+  /* width: 18rem; */
+  width: 100%;
   height: 3rem;
   color: var(--White);
   /* font-weight: bold; */
@@ -140,6 +141,10 @@ body {
   border: 0.1px solid var(--grey-2);
   border-radius: var(--border-radius-2);
   cursor: pointer;
+}
+
+.btn:hover {
+  background-color: var(--primary-color);
 }
 
 /* Second Page */
@@ -194,6 +199,7 @@ body {
     --border-radius-2: 8px;
     --font-size-1: 16px;
     --padding: 0rem 0 0 4rem;
+    --padding-2: 0 3.2rem 0 3.2rem;
   }
 
   body {
@@ -286,5 +292,29 @@ body {
   color: var(--Grey);
   border: 0.1px solid var(--grey-2);
   cursor: pointer; */
+  }
+
+  .modal {
+    padding: var(--padding-2);
+    background: #fff;
+    border-radius: var(--border-radius);
+    /* margin-top: 0; */
+
+    /* display: flex;
+    align-items: center;
+    justify-content: center; */
+  }
+
+  .second-paragraph {
+    margin: 0 0 2rem 0;
+  }
+
+  .btn-2 {
+    margin: 0 0 3rem 0;
+  }
+
+  .success-icon {
+    margin: 1.5rem 0 1rem 0;
+    width: 3 rem;
   }
 }
