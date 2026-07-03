@@ -10,6 +10,7 @@
 
   --padding: 2rem;
   --padding-2: 0 0 0 1rem;
+  --padding-3: 0 5rem 0 5rem;
 
   --font-size-1: 1rem;
   --font-size-2: calc(var(--font-size-1) * 2.2);
@@ -58,6 +59,7 @@ body {
   object-fit: cover;
   overflow: hidden;
   border-radius: var(--border-radius);
+  display: inline-block;
 }
 
 .signup-img2 {
@@ -149,7 +151,8 @@ body {
 
 /* Second Page */
 .modal {
-  padding: var(--padding);
+  padding: var(--padding-3);
+  /* text-align: center; */
 }
 
 .hidden {
@@ -177,6 +180,10 @@ body {
 
 .success {
   display: active;
+}
+
+.main {
+  margin-bottom: 2rem;
 }
 
 /* Mobile  */
@@ -311,6 +318,11 @@ body {
 
   .btn-2 {
     margin: 0 0 3rem 0;
+    width: 100%;
+  }
+
+  .second-header {
+    /* font-size-1: 1rem; */
   }
 
   .success-icon {

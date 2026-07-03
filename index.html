@@ -29,7 +29,7 @@
   </head>
   <body>
     <div class="main-container">
-      <main>
+      <main class="main">
         <div class="card">
           <div class="image-container">
             <img
@@ -74,11 +74,12 @@
                 <label for="email"></label>
                 <input
                   type="email"
-                  required
                   class="email-box"
                   name="email"
                   placeholder=" email@company.com"
+                  required
                 />
+                <span id="email-error" class="error-message"></span>
               </div>
             </form>
 
