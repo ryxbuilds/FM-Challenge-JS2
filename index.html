@@ -70,8 +70,12 @@
 
             <form action="email" class="email-form">
               <div class="email-div">
-                <p class="email-p">Email address</p>
+                <div class="validate-name">
+                  <p class="email-p">Email address</p>
+                  <span id="email-error" class="error-message"></span>
+                </div>
                 <label for="email"></label>
+
                 <input
                   type="email"
                   class="email-box"
@@ -79,7 +83,6 @@
                   placeholder=" email@company.com"
                   required
                 />
-                <span id="email-error" class="error-message"></span>
               </div>
             </form>
 
