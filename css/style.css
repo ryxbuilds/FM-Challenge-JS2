@@ -37,6 +37,13 @@ body {
   font-family: "roboto", sans-serif;
   color: var(--neutral-color-2);
   font-size: var(--font-size-1);
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* padding: 2rem 0 0 0; */
 }
 
 /* Pre-written code */
@@ -51,7 +58,6 @@ body {
 .main-container {
   max-width: 23.4rem;
   margin: 0 auto;
-  min-height: 100vh;
 }
 
 .card {
@@ -221,10 +227,6 @@ body {
   display: active;
 }
 
-.main {
-  margin-bottom: 2rem;
-}
-
 /* Mobile  */
 
 /* @media (min-width: 23.4rem) {
@@ -256,13 +258,12 @@ body {
 
     display: flex;
     align-items: center;
-    justify-items: center;
+    justify-content: center;
   }
 
   .main-container {
     max-width: 90rem;
 
-    min-height: 100vh;
     /* display: flex; */
     /* align-items: center; */
     /* justify-content: center; */
