@@ -23,6 +23,11 @@
   box-sizing: border-box;
 }
 
+@font-face {
+  font-family: "roboto";
+  src: url("./assets/fonts/Roboto-Bold.ttf");
+}
+
 body {
   font-family: roboto, sans-serif;
   color: var(--neutral-color-2);
@@ -242,7 +247,7 @@ body {
 
   .main-container {
     max-width: 90rem;
-    /* padding: 15rem 4rem 4rem 4rem; */
+
     min-height: 100vh;
     /* display: flex; */
     /* align-items: center; */
