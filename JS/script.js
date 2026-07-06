@@ -52,12 +52,12 @@ const secondPage = function (e) {
 
     return;
   }
-  successKey();
+  successKey(); // Calling a function
 };
 
 // Dismiss button function and the reset
 const dismissPge = function (e) {
-  event.preventDefault();
+  event.preventDefault(); // Prevents the default behavior
 
   successPage.classList.add("hidden");
   imageCard.classList.remove("hidden");
